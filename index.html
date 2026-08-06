@@ -3,118 +3,293 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Kho Mod Minecraft Bedrock</title>
+    <title>Kho Mod Minecraft Bedrock - Tổng Hợp</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
     <style>
+        :root {
+            --bg-color: #121212;
+            --card-bg: #1a1a1a;
+            --text-primary: #ffffff;
+            --accent-color: #ff9800;
+            --text-secondary: #b0b0b0;
+            --border-color: #333;
+            --shadow-soft: 0 10px 20px rgba(0, 0, 0, 0.3);
+            --transition-speed: 0.3s ease;
+        }
+
         body {
-            font-family: Arial, sans-serif;
-            background-color: #121212;
-            color: #ffffff;
+            font-family: 'Poppins', sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-primary);
             margin: 0;
-            padding: 20px;
-        }
-        header {
-            text-align: center;
-            padding: 25px;
-            background-color: #1f1f1f;
-            border-radius: 10px;
-            margin-bottom: 20px;
-            border-bottom: 4px solid #ff9800;
-        }
-        header h1 {
-            color: #ff9800;
-            margin-bottom: 5px;
-        }
-        .section-title {
-            color: #ff9800;
-            border-bottom: 2px solid #333;
-            padding-bottom: 5px;
-            margin-top: 30px;
-        }
-        .mod-container {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-            gap: 20px;
-            margin-top: 15px;
-        }
-        .mod-card {
-            background-color: #1f1f1f;
-            padding: 20px;
-            border-radius: 8px;
-            box-shadow: 0 4px 6px rgba(0,0,0,0.4);
-            border-left: 4px solid #ff9800;
-        }
-        .mod-card h3 {
-            margin-top: 0;
-            color: #ffffff;
-        }
-        .badge {
-            background-color: #333;
-            color: #ff9800;
-            padding: 3px 8px;
-            font-size: 12px;
-            border-radius: 4px;
-            display: inline-block;
-            margin-bottom: 10px;
-        }
-        .btn {
-            display: inline-block;
-            background-color: #ff9800;
-            color: #121212;
-            font-weight: bold;
-            padding: 10px 15px;
-            text-decoration: none;
-            border-radius: 4px;
-            margin-top: 10px;
-        }
-        .btn:hover {
-            background-color: #e68900;
-        }
-        .guide {
-            background-color: #1f1f1f;
-            padding: 15px 20px;
-            border-radius: 8px;
-            margin-top: 30px;
-            font-size: 14px;
+            padding: 0;
+            box-sizing: border-box;
             line-height: 1.6;
         }
-        .guide h3 {
-            color: #ff9800;
+
+        .main-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        header {
+            text-align: center;
+            padding: 40px 20px;
+            background: linear-gradient(135deg, #1f1f1f 0%, #121212 100%);
+            border-radius: 16px;
+            margin-bottom: 30px;
+            box-shadow: var(--shadow-soft);
+            border: 1px solid var(--border-color);
+        }
+
+        header h1 {
+            font-size: 2.3rem;
+            color: var(--accent-color);
+            margin-bottom: 10px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            font-weight: 700;
+        }
+
+        header p {
+            color: var(--text-secondary);
+            font-size: 0.95rem;
+            max-width: 600px;
+            margin: 0 auto;
+        }
+
+        .section-title {
+            font-size: 1.4rem;
+            color: var(--accent-color);
+            margin-top: 40px;
+            margin-bottom: 20px;
+            display: flex;
+            align-items: center;
+            font-weight: 600;
+        }
+
+        .section-title::before {
+            content: '';
+            display: inline-block;
+            width: 8px;
+            height: 26px;
+            background-color: var(--accent-color);
+            margin-right: 15px;
+            border-radius: 4px;
+        }
+
+        .mod-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+            gap: 25px;
+        }
+
+        .mod-card {
+            background-color: var(--card-bg);
+            padding: 22px;
+            border-radius: 16px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+            border: 1px solid var(--border-color);
+            transition: all var(--transition-speed);
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+
+        .mod-card:hover {
+            transform: translateY(-8px);
+            box-shadow: var(--shadow-soft);
+            border-color: var(--accent-color);
+        }
+
+        .badge {
+            background-color: rgba(255, 152, 0, 0.1);
+            color: var(--accent-color);
+            padding: 4px 10px;
+            font-size: 0.7rem;
+            border-radius: 50px;
+            display: inline-block;
+            margin-bottom: 12px;
+            font-weight: 600;
+            text-transform: uppercase;
+        }
+
+        .mod-card h3 {
             margin-top: 0;
+            margin-bottom: 8px;
+            color: var(--text-primary);
+            font-size: 1.15rem;
+            font-weight: 600;
+        }
+
+        .mod-card p {
+            color: var(--text-secondary);
+            font-size: 0.9rem;
+            margin-bottom: 20px;
+            flex-grow: 1;
+        }
+
+        .btn {
+            display: inline-block;
+            background-color: var(--accent-color);
+            color: #000;
+            font-weight: 700;
+            padding: 10px 20px;
+            text-decoration: none;
+            border-radius: 50px;
+            transition: var(--transition-speed);
+            text-transform: uppercase;
+            font-size: 0.8rem;
+            letter-spacing: 0.5px;
+            text-align: center;
+        }
+
+        .btn:hover {
+            background-color: #fff;
+            color: var(--accent-color);
+            box-shadow: 0 5px 15px rgba(255, 255, 255, 0.2);
+        }
+
+        .guide {
+            background-color: var(--card-bg);
+            padding: 25px;
+            border-radius: 16px;
+            margin-top: 40px;
+            font-size: 0.95rem;
+            line-height: 1.7;
+            border: 1px solid var(--border-color);
+        }
+
+        .guide h3 {
+            color: var(--accent-color);
+            margin-top: 0;
+            font-size: 1.3rem;
+            margin-bottom: 15px;
+        }
+        
+        .guide p {
+            color: var(--text-secondary);
+        }
+
+        footer {
+            text-align: center;
+            padding: 30px;
+            color: var(--text-secondary);
+            font-size: 0.85rem;
+            border-top: 1px solid var(--border-color);
+            margin-top: 40px;
+        }
+
+        @media (max-width: 768px) {
+            header h1 {
+                font-size: 1.8rem;
+            }
+            .mod-container {
+                grid-template-columns: 1fr;
+            }
         }
     </style>
 </head>
 <body>
 
-    <header>
-        <h1>Kho Mod Minecraft Bedrock (PE)</h1>
-        <p>Tổng hợp Add-on, Texture Pack và Shader siêu đẹp cho điện thoại!</p>
-    </header>
+    <div class="main-container">
+        <header>
+            <h1>KHO MOD MINECRAFT BEDROCK</h1>
+            <p>Tuyển tập Add-on, Behavior Pack và Shader đỉnh nhất tối ưu cho điện thoại</p>
+        </header>
 
-    <h2 class="section-title">📦 Danh sách Add-on & Shader nổi bật</h2>
-    <div class="mod-container">
-        <!-- Mẫu Mod 1 -->
-        <div class="mod-card">
-            <span class="badge">Add-on / Behavior</span>
-            <h3>Ví dụ: Furnicraft Addon</h3>
-            <p>Thêm hàng loạt đồ nội thất trang trí đẹp mắt vào thế giới sinh tồn của bạn.</p>
-            <a href="#" class="btn" target="_blank">Tải xuống (.mcpack)</a>
+        <!-- PHẦN 1: ADD-ON & BEHAVIOR -->
+        <h2 class="section-title">📦 Add-on & Gameplay Nổi Bật</h2>
+        <div class="mod-container">
+            <!-- Mod 1 -->
+            <div class="mod-card">
+                <div>
+                    <span class="badge">Furniture / Add-on</span>
+                    <h3>Furnicraft 3D Addon</h3>
+                    <p>Thêm hơn 100 đồ nội thất 3D đẹp mắt như ghế sofa, TV, tủ lạnh để trang trí nhà cửa.</p>
+                </div>
+                <a href="https://mcpedl.com/furnicraft-addon/" class="btn" target="_blank">Tải xuống / Xem</a>
+            </div>
+
+            <!-- Mod 2 -->
+            <div class="mod-card">
+                <div>
+                    <span class="badge">Utility / Add-on</span>
+                    <h3>Dynamic Lighting</h3>
+                    <p>Cầm đuốc hoặc các vật phẩm sáng trên tay sẽ tự động phát sáng không gian xung quanh.</p>
+                </div>
+                <a href="https://mcpedl.com/dynamic-lighting-addon/" class="btn" target="_blank">Tải xuống / Xem</a>
+            </div>
+
+            <!-- Mod 3 -->
+            <div class="mod-card">
+                <div>
+                    <span class="badge">Animation / Add-on</span>
+                    <h3>Actions & Stuff</h3>
+                    <p>Đổi hoạt ảnh (animation) chuyển động của nhân vật, quái vật mượt mà chuẩn như bản Java.</p>
+                </div>
+                <a href="https://mcpedl.com/actions-and-stuff-texture-pack/" class="btn" target="_blank">Tải xuống / Xem</a>
+            </div>
+
+            <!-- Mod 4 -->
+            <div class="mod-card">
+                <div>
+                    <span class="badge">Pets / Add-on</span>
+                    <h3>SparkPets Addon</h3>
+                    <p>Mang theo nhiều loài thú cưng độc lạ, có thể tương tác, thuần hóa và mặc giáp riêng.</p>
+                </div>
+                <a href="https://mcpedl.com/" class="btn" target="_blank">Tải xuống / Xem</a>
+            </div>
         </div>
 
-        <!-- Mẫu Mod 2 -->
-        <div class="mod-card">
-            <span class="badge">Shader / Đồ họa</span>
-            <h3>Ví dụ: New Render Shader</h3>
-            <p>Làm cho nước trong hơn, mây đẹp hơn và ánh sáng lung linh trên mobile.</p>
-            <a href="#" class="btn" target="_blank">Tải xuống (.mcpack)</a>
+        <!-- PHẦN 2: SHADER & ĐỒ HỌA -->
+        <h2 class="section-title">🌅 Shader & Đồ Họa Cực Đẹp</h2>
+        <div class="mod-container">
+            <!-- Shader 1 -->
+            <div class="mod-card">
+                <div>
+                    <span class="badge">Graphics / Shader</span>
+                    <h3>New Render Shader</h3>
+                    <p>Làm nước trong vắt, mây bay chân thực, tối ưu cực tốt cho máy mobile không giật lag.</p>
+                </div>
+                <a href="https://mcpedl.com/new-render-shader/" class="btn" target="_blank">Tải xuống / Xem</a>
+            </div>
+
+            <!-- Shader 2 -->
+            <div class="mod-card">
+                <div>
+                    <span class="badge">Graphics / Shader</span>
+                    <h3>ESBE 3G Shader</h3>
+                    <p>Shader huyền thoại mang lại màu sắc rực rỡ, ánh sáng hoàng hôn và ban đêm ảo diệu.</p>
+                </div>
+                <a href="https://mcpedl.com/esbe-3g-shader/" class="btn" target="_blank">Tải xuống / Xem</a>
+            </div>
+
+            <!-- Shader 3 -->
+            <div class="mod-card">
+                <div>
+                    <span class="badge">Graphics / Shader</span>
+                    <h3>YSSBE Shader</h3>
+                    <p>Đồ họa đỉnh cao với hiệu ứng bóng đổ sắc nét, phản chiếu ánh sáng cực kỳ chân thực.</p>
+                </div>
+                <a href="https://mcpedl.com/" class="btn" target="_blank">Tải xuống / Xem</a>
+            </div>
+        </div>
+
+        <!-- HƯỚNG DẪN -->
+        <div class="guide">
+            <h3>💡 Hướng dẫn cài đặt cho điện thoại:</h3>
+            <p>1. Tải file có đuôi <b>.mcpack</b> hoặc <b>.mcworld</b> về điện thoại.</p>
+            <p>2. Nhấn vào file vừa tải, chọn mở bằng ứng dụng <b>Minecraft PE</b>.</p>
+            <p>3. Game sẽ tự động nhập file. Vào cài đặt thế giới (World Settings) để bật Resource Packs hoặc Behavior Packs lên là chiến được ngay!</p>
         </div>
     </div>
-
-    <div class="guide">
-        <h3>💡 Hướng dẫn cài đặt cho điện thoại:</h3>
-        <p>1. Tải file có đuôi <b>.mcpack</b> hoặc <b>.mcworld</b> về điện thoại.</p>
-        <p>2. Nhấn vào file vừa tải, chọn mở bằng ứng dụng <b>Minecraft</b>.</p>
-        <p>3. Game sẽ tự động khởi động và hiện thông báo "Import Started". Vào cài đặt thế giới (World Settings) để bật Resource Packs / Behavior Packs lên là xong!</p>
-    </div>
+    
+    <footer>
+        <p>&copy; 2026 Kho Mod Minecraft Bedrock. Tổng hợp bởi Gia Han.</p>
+    </footer>
 
 </body>
-</html>
+    </html>
+                
